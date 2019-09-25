@@ -6,6 +6,7 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| bookshelf_id    | integer   | not null, unique          |
 | timestamp       | datetime  | not null                  |
 * index on username, unique: true
 * index on email, unique: true
