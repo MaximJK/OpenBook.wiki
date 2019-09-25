@@ -16,10 +16,11 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, unique      |
+| author      | string    | not null     |
 | review_ids  | integer   |                       |
 | body        | string    | not null              |
 | readStatus  | string    | not null              |
-| cover_url   | url       |               |
+| cover_url   | url       |                       |
 | timestamp   | datetime  | not null              |
 # Bookshelf
 | column name | data type | details               |
