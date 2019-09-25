@@ -27,7 +27,7 @@
 | book_ids    | integer   |                       |
 | book_read   | datetime  |                       |
 | timestamp   | datetime  | not null              |
-#reviews
+# Reviews
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
