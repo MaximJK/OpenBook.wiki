@@ -28,7 +28,6 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null              |
 | book_ids    | integer   |                       |
-| book_read   | datetime  |                       |
 | timestamp   | datetime  | not null              |
 # Reviews
 | column name | data type | details               |
