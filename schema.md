@@ -18,6 +18,7 @@
 | review_ids  | integer   |                       |
 | body        | string    | not null              |
 | readStatus  | string    | not null              |
+| cover_url   | url       |               |
 | timestamp   | datetime  | not null              |
 # Bookshelf
 | column name | data type | details               |
