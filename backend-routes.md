@@ -16,7 +16,7 @@ API Endpoints
 * DELETE /api/bookshelf/:id - removes book from bookshelf
 
 ## reviews
-GET /api/books/reviews/:id For getting a review
-POST /api/books/:book_id/reviews For creating a review
-DELETE /api/books/reviews/:id For deleting a review
-PATCH /api/books/:book_id/reviews/:id For editing a review
+* GET /api/books/reviews/:id For getting a review
+* POST /api/books/:book_id/reviews For creating a review
+* DELETE /api/books/reviews/:id For deleting a review
+* PATCH /api/books/:book_id/reviews/:id For editing a review
