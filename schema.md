@@ -3,10 +3,8 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| bookshelf_id    | integer   | not null, unique          |
 | timestamp       | datetime  | not null                  |
 * index on username, unique: true
 * index on email, unique: true
@@ -16,18 +14,23 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, unique      |
-| author      | string    | not null     |
-| review_ids  | integer   |                       |
+| author      | string    | not null              |
 | body        | string    | not null              |
-| readStatus  | string    | not null              |
 | cover_url   | url       |                       |
 | timestamp   | datetime  | not null              |
-# Bookshelf
+# Bookshelves
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null              |
-| book_ids    | integer   |                       |
+| name        | string    | not null              |
+| timestamp   | datetime  | not null              |
+# Bookshelf_books
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| book_id     | integer   | not null              |
+| bookshelf_id| integer   | not null              |
 | timestamp   | datetime  | not null              |
 # Reviews
 | column name | data type | details               |
