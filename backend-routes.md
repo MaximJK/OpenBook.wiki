@@ -10,10 +10,17 @@ API Endpoints
 * GET /api/books/ - gets all books
 * POST /api/books/:id - book, info, reviews
 
-## Bookshelf
-* GET /api/bookshelf/- shows current_users bookshelf
-* POST /api/bookshelf/:id - adds book to bookshelf
-* DELETE /api/bookshelf/:id - removes book from bookshelf
+
+## Bookshelves
+* GET /api/bookshelves/- shows current_users bookshelf
+* GET /api/bookshelves/:id - 
+* POST /api/bookshelves/ - creates bookshelf
+* PATCH /api/bookshelves/ - edits bookshelf
+* DELETE /bookshelves/ - destroys bookshelf
+
+## Bookshelf_books
+* POST /api/bookshelf_books/ - adds book to bookshelf
+* DELETE /api/bookshelf_books/ - removes book from bookshelf
 
 ## Reviews
 * GET /api/books/reviews/:id For getting a review
