@@ -14,9 +14,8 @@ OpenBook,a GoodReads clone is a social cataloging application that enables users
 ### **4. Bookshelves (10/06/2019, 2 days)**
 * Logged in users can add and remove books to their bookshelf
 * Bookshelf has displays users relationship to the book
+* Users have three bookshelves to organize books: 'Read','Currently Reading' or 'Want to Read'
 ### **5. Reviews (10/08/2019, 1 day)**
-* Users can leave a review of a book
+* Users can leave a review of a book and edit that review
 * Users can like other users reviews
-### **6. Read Status (10/09/2019, 1 day)**
-* Users can label books on their bookshelves as 'Read','Currently Reading' or 'Want to Read'
 ### **7. Production README (10/10/2019, 0.5 days)**
