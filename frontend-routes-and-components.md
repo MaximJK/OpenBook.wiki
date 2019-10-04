@@ -1,10 +1,9 @@
 ## Frontend Routes
 * / - splash
-* /login - for login
-* /signup - for signup
+
 * /books/:bookId - shows book, info and reviews
 * /bookshelf/ - for showing current_user's bookshelves
-
+* /bookshelf/:id - shows books on bookshelf
 ## Components
 Root
     App
