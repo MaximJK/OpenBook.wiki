@@ -3,9 +3,11 @@ GET / StaticPagesController#root
 API Endpoints
 ## Users
 * POST /api/users - sign up
+
 ## Session
 * POST /api/session - log in
 * DELETE /api/session - log out
+
 ## Books
 * GET /api/books/ - gets all books
 * POST /api/books/:id - book, info, reviews
