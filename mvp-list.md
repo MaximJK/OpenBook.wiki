@@ -18,4 +18,4 @@ OpenBook,a GoodReads clone is a social cataloging application that enables users
 ### **5. Reviews (10/08/2019, 1 day)**
 * Users can leave a review of a book and edit that review
 * Users can like other users reviews
-### **7. Production README (10/10/2019, 0.5 days)**
+### **6. Production README (10/10/2019, 0.5 days)**
